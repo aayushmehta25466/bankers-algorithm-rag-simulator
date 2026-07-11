@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+/* Process colors for chips */
+:root {
+  --pc0: #3b82f6; --pc1: #ec4899; --pc2: #8b5cf6;
+  --pc3: #10b981; --pc4: #f59e0b; --pc5: #06b6d4;
+  --pc6: #f97316; --pc7: #6b7280;
+}
+
+.pc0 { background: #eff6ff; color: #1d4ed8; border-color: #93c5fd; }
+.pc1 { background: #fdf2f8; color: #be185d; border-color: #f9a8d4; }
+.pc2 { background: #f5f3ff; color: #6d28d9; border-color: #c4b5fd; }
+.pc3 { background: #ecfdf5; color: #047857; border-color: #6ee7b7; }
+.pc4 { background: #fffbeb; color: #b45309; border-color: #fcd34d; }
+.pc5 { background: #ecfeff; color: #0e7490; border-color: #67e8f9; }
+
+@keyframes dash-march {
+  to { stroke-dashoffset: -12; }
+}
+@keyframes pulse-ring {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 0.7; transform: scale(1.15); }
+}
